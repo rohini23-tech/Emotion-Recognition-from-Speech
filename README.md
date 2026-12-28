@@ -77,6 +77,23 @@ streamlit run app.py
 ## 📊 Application Output
 The dashboard displays predicted emotions, confidence scores, probability charts, audio waveforms, and prediction analytics.
 
+## 📸 Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### overview
+![overview](screenshots/overview.png)
+
+### audio waveforms
+![audio waveforms](screenshots/audio waveforms.png)
+
+### analytics
+![analytics](screenshots/analytics.png)
+
+### prediction
+![prediction](screenshots/prediction.png)
+
 ## 📜 Dataset Credits
 Dataset: RAVDESS (Ryerson Audio-Visual Database of Emotional Speech and Song).
 
