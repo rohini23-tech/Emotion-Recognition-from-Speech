@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Dataset and temporary files
+data/
+outputs/prediction_history.csv
+
+# Old backup files
+app_backup.py
+app_old.py
+
+# Temporary files
+.DS_Store
