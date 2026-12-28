@@ -80,19 +80,19 @@ The dashboard displays predicted emotions, confidence scores, probability charts
 ## 📸 Screenshots
 
 ### Main Dashboard
-![Main Dashboard](Screenshots/dashboard.png)
+![Main Dashboard](screenshots/dashboard.png)
 
 ### Overview
-![Overview](Screenshots/overview.png)
+![Overview](screenshots/overview.png)
 
 ### Audio Waveforms
 ![Audio Waveforms](screenshots/audio%20waveforms.png)
 
 ### Analytics
-![Analytics](Screenshots/analytics.png)
+![Analytics](screenshots/analytics.png)
 
 ### Prediction
-![Prediction](Screenshots/prediction.png)
+![Prediction](screenshots/prediction.png)
 
 ## 📜 Dataset Credits
 Dataset: RAVDESS (Ryerson Audio-Visual Database of Emotional Speech and Song).
